@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="NOVA — a fresh, focused mobile dashboard concept.">
+  <title>NOVA — Your day, in rhythm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="phone-shell">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="NOVA home"><span class="brand-mark">✳</span><span>NOVA</span></a>
+      <button class="avatar" aria-label="Open profile">TA</button>
+    </header>
+
+    <section class="welcome">
+      <p class="eyebrow" id="today-label">MONDAY, 21 DECEMBER</p>
+      <h1>Make room<br>for <span>what matters.</span></h1>
+      <p class="subcopy">A little clarity goes a long way. Here's your day.</p>
+    </section>
+
+    <section class="focus-card">
+      <div class="focus-top"><span class="pill"><i></i> DAILY FOCUS</span><span class="focus-count">01 <b>/ 03</b></span></div>
+      <div class="focus-content"><div><p class="muted">YOUR MAIN THING</p><h2>Build something<br>that feels like you.</h2></div><div class="orbit"><span>✳</span></div></div>
+      <div class="progress-track"><span></span></div>
+      <div class="focus-bottom"><span>You're finding your flow</span><span>32%</span></div>
+    </section>
+
+    <section class="section-head"><div><p class="eyebrow">YOUR SPACE</p><h2>Today at a glance</h2></div><button class="more-btn" aria-label="More options">···</button></section>
+    <section class="stats-grid">
+      <article class="stat-card mint"><div class="stat-icon">◷</div><p>FOCUS TIME</p><strong>2.4<span>h</span></strong><small>+18% this week</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+      <article class="stat-card lilac"><div class="stat-icon">↗</div><p>YOUR MOMENTUM</p><strong>84<span>%</span></strong><small>You're on a roll</small><div class="ring"><span>84</span></div></article>
+    </section>
+
+    <section class="section-head tasks-heading"><div><p class="eyebrow">KEEP IT MOVING</p><h2>Next up</h2></div><span class="task-total" id="task-total">2 tasks</span></section>
+    <section class="task-list" id="task-list">
+      <label class="task"><input type="checkbox"><span class="checkmark"></span><span class="task-copy"><b>Sketch the first idea</b><small>Creative work · 25 min</small></span><span class="task-time">09:30</span></label>
+      <label class="task"><input type="checkbox"><span class="checkmark"></span><span class="task-copy"><b>Take a proper break</b><small>Reset · 15 min</small></span><span class="task-time">11:00</span></label>
+    </section>
+
+    <section class="quote-card"><span class="quote-mark">“</span><p>Small steps still<br>move you forward.</p><span class="quote-foot">A NOTE TO YOURSELF <b>✳</b></span></section>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <a class="nav-item active" href="#"><span>⌂</span><small>Home</small></a>
+      <a class="nav-item" href="#task-list"><span>▤</span><small>Tasks</small></a>
+      <button class="add-button" id="add-task" aria-label="Add a task">＋</button>
+      <a class="nav-item" href="#stats-grid"><span>◉</span><small>Insights</small></a>
+      <a class="nav-item" href="#quote-card"><span>◌</span><small>Profile</small></a>
+    </nav>
+    <div class="home-indicator"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
