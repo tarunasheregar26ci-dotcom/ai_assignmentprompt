@@ -1,0 +1,10 @@
+{
+  "id": "com.tarunasheregar.lgtvprivacyshield",
+  "version": "1.0.0",
+  "vendor": "Tarun A Sheregar",
+  "type": "web",
+  "main": "index.html",
+  "title": "LG TV Privacy Shield",
+  "uiRevision": 2,
+  "requiredPermissions": []
+}
