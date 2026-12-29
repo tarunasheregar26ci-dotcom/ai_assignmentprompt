@@ -2,10 +2,22 @@
 
 A lightweight, remote-friendly privacy dashboard and settings guide for LG webOS TVs.
 
+## Camera and microphone: what actually blocks access
+This app itself **does not block** camera or microphone access. A normal third-party webOS app cannot assume it has authority to revoke permissions granted to other apps or enforce a system-wide hardware block.
+
+For supported LG TV models, use the TV's built-in per-app controls:
+1. Press **Settings** on the remote.
+2. Open **All Settings → Support → Privacy & Terms → App Permissions**. On some models the menu is under **General** or **External Devices**.
+3. Open **Microphone** and deny access to each app that should not use it.
+4. Open **Camera** and deny access to each app that should not use it.
+5. Review the lists after installing apps or updating TV software.
+
+LG's menu labels and available controls vary by model, region, and webOS version. Check the user guide for your exact TV. These controls are per-app; do not assume they disable every built-in voice feature or physically disconnect a camera/microphone.
+
 ## Features
 - TV-friendly interface navigable with a remote or keyboard.
-- Guidance for reviewing privacy, voice, advertising, and app-permission settings.
-- Clear capability boundaries: it does not pretend to control privileged TV settings.
+- Step-by-step guidance for camera and microphone permission review.
+- Guidance for privacy, voice, advertising, and app-permission settings.
 - Local static web assets; no analytics, accounts, telemetry, external scripts, or network calls.
 
 ## What it does not do
@@ -13,8 +25,6 @@ A lightweight, remote-friendly privacy dashboard and settings guide for LG webOS
 - It does not change permissions belonging to other apps.
 - It does not block advertisements, trackers, DNS requests, or network traffic.
 - It does not inspect viewing activity or collect personal information.
-
-Menu names and controls vary by TV model, region, and webOS version. Treat this as a guide, not a guarantee that every menu exists on every TV.
 
 ## Project files
 - `appinfo.json` — webOS application metadata.
