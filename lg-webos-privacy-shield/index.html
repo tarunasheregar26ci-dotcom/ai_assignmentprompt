@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>LG TV Privacy Shield</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">PS</div>
+      <div><p class="eyebrow">LOCAL-FIRST PRIVACY GUIDE</p><h1>LG TV Privacy Shield</h1></div>
+      <span class="status"><span class="dot"></span> Offline-friendly</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">YOUR TV. YOUR CHOICES.</p>
+      <h2>Make privacy settings easier to understand.</h2>
+      <p class="intro">A remote-friendly guide to reviewing privacy, voice, and advertising options on your LG TV.</p>
+      <div class="notice"><strong>Honest by design:</strong> This app does not silently change system settings, disable other apps, or promise to block all tracking.</div>
+    </section>
+    <section class="tiles" aria-label="Privacy topics">
+      <button class="tile selected" data-panel="privacy"><span class="tile-icon">◈</span><span class="tile-title">Privacy review</span><span class="tile-sub">Review TV data options</span></button>
+      <button class="tile" data-panel="voice"><span class="tile-icon">◉</span><span class="tile-title">Voice & microphone</span><span class="tile-sub">Check voice features</span></button>
+      <button class="tile" data-panel="ads"><span class="tile-icon">▦</span><span class="tile-title">Ads & tracking</span><span class="tile-sub">Review ad preferences</span></button>
+      <button class="tile" data-panel="checklist"><span class="tile-icon">✓</span><span class="tile-title">My checklist</span><span class="tile-sub">A simple privacy audit</span></button>
+    </section>
+    <section class="panel" aria-live="polite">
+      <p class="eyebrow">START HERE</p><h2 id="panel-title">Privacy review</h2>
+      <p id="panel-description">Review the privacy and terms options available for your model and region.</p>
+      <ol id="panel-steps"><li>Press Settings on your LG remote.</li><li>Look for General, Support, or Privacy & Terms. Menu names vary by webOS version.</li><li>Review each option and change only settings you understand.</li></ol>
+      <p class="tip" id="panel-tip">Record original values before changing anything.</p>
+    </section>
+    <footer><p>Version 1.0.0 · No accounts · No analytics · No network requests</p><p>This is a settings guide, not a system-level blocker. Verify options on your own TV.</p></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
